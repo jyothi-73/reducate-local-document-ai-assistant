@@ -41,6 +41,21 @@ This application allows users to upload a PDF document and ask questions about i
 
 ## Evaluation
 The assistant was evaluated using 25 questions across easy, hard, and unanswerable categories. Top-K = 3 and Top-K = 5 retrieval configurations were compared.
+### Evaluation Workbook
+
+The workbook `Reducate_AI_Assistant_Evaluation.xlsx` includes:
+
+**Part B – Evaluation**
+- Evaluation – 25 test questions
+- TopK5 – Top-K retrieval comparison
+- Comparison – Performance comparison
+- Failure_Analysis – Three major failure cases
+- Evaluation_Summary – Overall findings
+
+**Part C – University Scoring**
+- University Scores – 25 private Indian universities
+- Methodology – Scoring criteria
+- Top Five Rationale – Reasons for top five selections
 
 ## Future Improvements
 - Improve retrieval relevance.
